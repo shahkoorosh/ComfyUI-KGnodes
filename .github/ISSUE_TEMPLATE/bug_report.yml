@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a bug in ComfyUI-KGnodes.
+labels: ["bug"]
+body:
+  - type: input
+    id: node
+    attributes:
+      label: Affected node
+      placeholder: e.g., Text Behind Image, Face Detector & Cropper
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the error message or unexpected output.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: |
+        - OS:
+        - ComfyUI version:
+        - Python version:
+    validations:
+      required: true
